@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Step-React-App/static/css/main.29b0e223.css",
+    "main.js": "/Step-React-App/static/js/main.b70dc951.js",
+    "index.html": "/Step-React-App/index.html",
+    "main.29b0e223.css.map": "/Step-React-App/static/css/main.29b0e223.css.map",
+    "main.b70dc951.js.map": "/Step-React-App/static/js/main.b70dc951.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.29b0e223.css",
+    "static/js/main.b70dc951.js"
+  ]
+}
